@@ -10,6 +10,7 @@ document.addEventListener('page:loaded', () => {
         tags      : CONFIG.mathjax.tags
       },
       options: {
+        enableMenu: false,
         renderActions: {
           insertedScript: [200, () => {
             document.querySelectorAll('mjx-container').forEach(node => {
